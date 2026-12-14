@@ -6,6 +6,16 @@ KINN (Knowledge-Integrated Neural Network) is a Python-based deep learning proje
 
 The system classifies 23 healthy and diseased conditions across five crops: Apple, Corn, Pepper Bell, Potato, and Tomato.
 
+## Objectives
+
+- To develop an AI-based plant disease detection system.
+- To classify plant diseases using leaf images.
+- To apply deep learning for automated disease identification.
+- To improve model performance using the KINN architecture.
+- To use Explainable AI techniques to understand model predictions.
+- To highlight important image regions using Grad-CAM.
+
+
 ## Technologies Used
 - Python
 - PyTorch
